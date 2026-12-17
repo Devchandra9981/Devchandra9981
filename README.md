@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Devchandra Patel
 
-<!--
-**Devchandra9981/Devchandra9981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python and MetaTrader 5 developer based in India. I build trading bots, automation tools and AI-assisted apps.
 
-Here are some ideas to get you started:
+## What I work on
+- Trading systems in Python connected to MetaTrader 5
+- Automation scripts and data tools in Python
+- AI-assisted tools built on LLM APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python · MetaTrader 5 · C# · Angular · Azure
+
+## Hire me
+I take freelance work on [Upwork](https://www.upwork.com/freelancers/~0108e795482c71ee42).
